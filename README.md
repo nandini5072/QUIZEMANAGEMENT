@@ -139,5 +139,3 @@ Update DB credentials in code
 4. Run Project
 Click Run Project
 Start using application
-
-
