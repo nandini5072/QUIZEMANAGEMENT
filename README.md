@@ -36,6 +36,8 @@ This application allows admins to manage questions and students to take quizzes 
 ### 🔹 Home Screen
 ![Home](images/home.png)
 
+![image alt] {https://github.com/nandini5072/QUIZEMANAGEMENT/blob/d30c418f5c4323576c947de24c395277b3077ec3/Screenshot%20(199).png}
+
 👉 Entry point of the application with options for **Student, Admin, and Exit**
 
 ---
